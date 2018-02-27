@@ -4,7 +4,7 @@
 git remote add upstream git@github.com:yoshinani/yoshinani.git
 ```
 
-# ローカルの develop ブランチに upstream/master を marge
+# ローカルの develop ブランチに upstream/develop を marge
 
 ```
 git fetch upstream
