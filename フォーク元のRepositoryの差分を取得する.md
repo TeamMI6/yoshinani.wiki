@@ -9,3 +9,9 @@ git remote add upstream git@github.com:yoshinani/yoshinani.git
 ```
 git pull upstream develop
 ```
+
+# 差分を反映させる
+
+```
+git push origin develop
+```
