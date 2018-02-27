@@ -4,10 +4,11 @@
 git remote add upstream git@github.com:yoshinani/yoshinani.git
 ```
 
-# ローカルの develop ブランチに upstream/master を pull
+# ローカルの develop ブランチに upstream/master を marge
 
 ```
-git pull upstream develop
+git fetch upstream
+git merge upstream/develop
 ```
 
 # 差分を反映させる
