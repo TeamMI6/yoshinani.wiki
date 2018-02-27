@@ -8,6 +8,7 @@ git remote add upstream git@github.com:yoshinani/yoshinani.git
 
 ```
 git fetch upstream
+git checkout develop
 git merge upstream/develop
 ```
 
